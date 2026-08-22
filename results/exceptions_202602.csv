@@ -1,0 +1,22 @@
+control_id,control_name,entity_id,period,observed_value,expected_value,severity
+CTL-02,Entity key hygiene,E010,202602,'E010 ',E010,high
+CTL-03,Numeric type integrity,E003,202602,"'165,826,399.56'",numeric with no separators,high
+CTL-04,Duplicate facility rows,E007,202602,2 rows for TL,1 row,high
+CTL-05,As-of date agrees with period,E004,202602,2026-01-31,2026-02-28,high
+CTL-05,As-of date agrees with period,E005,202602,2025-02-28,2026-02-28,high
+CTL-08,Sign convention on drawn exposure,E009,202602,"-646,939,883.57",at or above zero,high
+CTL-12,Detail ties to summary by entity,E001,202602,"detail 2,440,049,486.54","summary 2,540,682,773.93",high
+CTL-12,Detail ties to summary by entity,E007,202602,"detail 3,161,619,311.86","summary 2,278,040,562.04",high
+CTL-12,Detail ties to summary by entity,E009,202602,"detail 828,729,220.30","summary 2,122,608,987.44",high
+CTL-13,Detail ties to summary at portfolio level,PORTFOLIO,202602,"detail 17,415,024,508.24","summary 17,925,958,812.95",high
+CTL-14,Entity population against prior month,E011,202602,absent this month,"present, as last month",high
+CTL-14,Entity population against prior month,E091,202602,absent this month,"present, as last month",high
+CTL-15,New entity without a prior-month record,E092,202602,not present last month,a prior month record,medium
+CTL-16,Reference data completeness,E092,202602,no limit record,a limit record,high
+CTL-17,Period-over-period movement,E002,202602,"-222,471,049.06 (-15.5%)",within 15%,medium
+CTL-17,Period-over-period movement,E007,202602,"927,867,580.55 (+41.5%)",within 15%,medium
+CTL-17,Period-over-period movement,E009,202602,"-1,309,064,303.51 (-61.2%)",within 15%,medium
+CTL-17,Period-over-period movement,E010,202602,"-557,101,338.63 (-29.1%)",within 15%,medium
+CTL-17,Period-over-period movement,E011,202602,"-1,437,438,248.20 (-100.0%)",within 15%,medium
+CTL-17,Period-over-period movement,E012,202602,"420,547,445.47 (+65.8%)",within 15%,medium
+CTL-18,Limit utilisation,E007,202602,108.9% of limit,at or under 100%,high

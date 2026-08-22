@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ERR-001",
+    "month": "202601",
+    "type": "duplicate_row",
+    "entity_id": "E002",
+    "facility_type": "WC",
+    "description": "E002 WC facility row written twice in the 202601 exposure extract"
+  },
+  {
+    "id": "ERR-002",
+    "month": "202602",
+    "type": "duplicate_row",
+    "entity_id": "E007",
+    "facility_type": "TL",
+    "description": "E007 TL facility row written twice in the 202602 exposure extract"
+  },
+  {
+    "id": "ERR-003",
+    "month": "202603",
+    "type": "duplicate_row",
+    "entity_id": "E001",
+    "facility_type": "LC",
+    "description": "E001 LC facility row written twice in the 202603 exposure extract"
+  },
+  {
+    "id": "ERR-004",
+    "month": "202604",
+    "type": "duplicate_row",
+    "entity_id": "E010",
+    "facility_type": "OD",
+    "description": "E010 OD facility row written twice in the 202604 exposure extract"
+  },
+  {
+    "id": "ERR-005",
+    "month": "202605",
+    "type": "duplicate_row",
+    "entity_id": "E004",
+    "facility_type": "TL",
+    "description": "E004 TL facility row written twice in the 202605 exposure extract"
+  },
+  {
+    "id": "ERR-006",
+    "month": "202606",
+    "type": "duplicate_row",
+    "entity_id": "E011",
+    "facility_type": "WC",
+    "description": "E011 WC facility row written twice in the 202606 exposure extract"
+  },
+  {
+    "id": "ERR-007",
+    "month": "202606",
+    "type": "duplicate_row",
+    "entity_id": "E003",
+    "facility_type": "TL",
+    "description": "E003 TL facility row written twice in the 202606 exposure extract"
+  },
+  {
+    "id": "ERR-008",
+    "month": "202602",
+    "type": "wrong_year_date",
+    "entity_id": "E005",
+    "facility_type": null,
+    "description": "E005 rows carry as-of date 2025-02-28 instead of 2026-02-28"
+  },
+  {
+    "id": "ERR-009",
+    "month": "202603",
+    "type": "wrong_year_date",
+    "entity_id": "E008",
+    "facility_type": null,
+    "description": "E008 rows carry as-of date 2025-03-31 instead of 2026-03-31"
+  },
+  {
+    "id": "ERR-010",
+    "month": "202603",
+    "type": "wrong_year_date",
+    "entity_id": "E012",
+    "facility_type": null,
+    "description": "E012 rows carry as-of date 2025-03-31 instead of 2026-03-31"
+  },
+  {
+    "id": "ERR-011",
+    "month": "202604",
+    "type": "wrong_year_date",
+    "entity_id": "E002",
+    "facility_type": null,
+    "description": "E002 rows carry as-of date 2025-04-30 instead of 2026-04-30"
+  },
+  {
+    "id": "ERR-012",
+    "month": "202605",
+    "type": "wrong_year_date",
+    "entity_id": "E009",
+    "facility_type": null,
+    "description": "E009 rows carry as-of date 2025-05-31 instead of 2026-05-31"
+  },
+  {
+    "id": "ERR-013",
+    "month": "202606",
+    "type": "wrong_year_date",
+    "entity_id": "E006",
+    "facility_type": null,
+    "description": "E006 rows carry as-of date 2025-06-30 instead of 2026-06-30"
+  },
+  {
+    "id": "ERR-014",
+    "month": "202601",
+    "type": "number_as_text",
+    "entity_id": "E006",
+    "facility_type": "TL",
+    "description": "E006 TL exposure written as text with thousands separators: 478,680,795.56"
+  },
+  {
+    "id": "ERR-015",
+    "month": "202601",
+    "type": "number_as_text",
+    "entity_id": "E009",
+    "facility_type": "WC",
+    "description": "E009 WC exposure written as text with thousands separators: 624,950,464.71"
+  },
+  {
+    "id": "ERR-016",
+    "month": "202602",
+    "type": "number_as_text",
+    "entity_id": "E003",
+    "facility_type": "LC",
+    "description": "E003 LC exposure written as text with thousands separators: 165,826,399.56"
+  },
+  {
+    "id": "ERR-017",
+    "month": "202603",
+    "type": "number_as_text",
+    "entity_id": "E010",
+    "facility_type": "TL",
+    "description": "E010 TL exposure written as text with thousands separators: 433,149,345.20"
+  },
+  {
+    "id": "ERR-018",
+    "month": "202604",
+    "type": "number_as_text",
+    "entity_id": "E005",
+    "facility_type": "WC",
+    "description": "E005 WC exposure written as text with thousands separators: 583,009,364.56"
+  },
+  {
+    "id": "ERR-019",
+    "month": "202604",
+    "type": "number_as_text",
+    "entity_id": "E012",
+    "facility_type": "TL",
+    "description": "E012 TL exposure written as text with thousands separators: 214,035,533.47"
+  },
+  {
+    "id": "ERR-020",
+    "month": "202605",
+    "type": "number_as_text",
+    "entity_id": "E001",
+    "facility_type": "OD",
+    "description": "E001 OD exposure written as text with thousands separators: 702,920,208.96"
+  },
+  {
+    "id": "ERR-021",
+    "month": "202606",
+    "type": "number_as_text",
+    "entity_id": "E008",
+    "facility_type": "WC",
+    "description": "E008 WC exposure written as text with thousands separators: 560,154,349.76"
+  },
+  {
+    "id": "ERR-022",
+    "month": "202602",
+    "type": "missing_entity",
+    "entity_id": "E011",
+    "facility_type": null,
+    "description": "E011 present in the prior month but absent from the 202602 extract entirely"
+  },
+  {
+    "id": "ERR-023",
+    "month": "202603",
+    "type": "missing_entity",
+    "entity_id": "E004",
+    "facility_type": null,
+    "description": "E004 present in the prior month but absent from the 202603 extract entirely"
+  },
+  {
+    "id": "ERR-024",
+    "month": "202605",
+    "type": "missing_entity",
+    "entity_id": "E007",
+    "facility_type": null,
+    "description": "E007 present in the prior month but absent from the 202605 extract entirely"
+  },
+  {
+    "id": "ERR-025",
+    "month": "202606",
+    "type": "missing_entity",
+    "entity_id": "E002",
+    "facility_type": null,
+    "description": "E002 present in the prior month but absent from the 202606 extract entirely"
+  },
+  {
+    "id": "ERR-026",
+    "month": "202601",
+    "type": "sign_flip",
+    "entity_id": "E012",
+    "facility_type": "TL",
+    "description": "E012 TL exposure carries a negative sign on a drawn facility"
+  },
+  {
+    "id": "ERR-027",
+    "month": "202602",
+    "type": "sign_flip",
+    "entity_id": "E009",
+    "facility_type": "LC",
+    "description": "E009 LC exposure carries a negative sign on a drawn facility"
+  },
+  {
+    "id": "ERR-028",
+    "month": "202603",
+    "type": "sign_flip",
+    "entity_id": "E006",
+    "facility_type": "WC",
+    "description": "E006 WC exposure carries a negative sign on a drawn facility"
+  },
+  {
+    "id": "ERR-029",
+    "month": "202604",
+    "type": "sign_flip",
+    "entity_id": "E008",
+    "facility_type": "TL",
+    "description": "E008 TL exposure carries a negative sign on a drawn facility"
+  },
+  {
+    "id": "ERR-030",
+    "month": "202605",
+    "type": "sign_flip",
+    "entity_id": "E010",
+    "facility_type": "WC",
+    "description": "E010 WC exposure carries a negative sign on a drawn facility"
+  },
+  {
+    "id": "ERR-031",
+    "month": "202601",
+    "type": "detail_summary_break",
+    "entity_id": "E003",
+    "facility_type": null,
+    "description": "E003 summary total overstated against the detail in 202601"
+  },
+  {
+    "id": "ERR-032",
+    "month": "202602",
+    "type": "detail_summary_break",
+    "entity_id": "E001",
+    "facility_type": null,
+    "description": "E001 summary total overstated against the detail in 202602"
+  },
+  {
+    "id": "ERR-033",
+    "month": "202603",
+    "type": "detail_summary_break",
+    "entity_id": "E005",
+    "facility_type": null,
+    "description": "E005 summary total overstated against the detail in 202603"
+  },
+  {
+    "id": "ERR-034",
+    "month": "202604",
+    "type": "detail_summary_break",
+    "entity_id": "E009",
+    "facility_type": null,
+    "description": "E009 summary total overstated against the detail in 202604"
+  },
+  {
+    "id": "ERR-035",
+    "month": "202605",
+    "type": "detail_summary_break",
+    "entity_id": "E012",
+    "facility_type": null,
+    "description": "E012 summary total overstated against the detail in 202605"
+  },
+  {
+    "id": "ERR-036",
+    "month": "202606",
+    "type": "detail_summary_break",
+    "entity_id": "E010",
+    "facility_type": null,
+    "description": "E010 summary total overstated against the detail in 202606"
+  },
+  {
+    "id": "ERR-037",
+    "month": "202601",
+    "type": "whitespace_key",
+    "entity_id": "E005",
+    "facility_type": "WC",
+    "description": "E005 WC row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-038",
+    "month": "202602",
+    "type": "whitespace_key",
+    "entity_id": "E010",
+    "facility_type": "TL",
+    "description": "E010 TL row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-039",
+    "month": "202603",
+    "type": "whitespace_key",
+    "entity_id": "E002",
+    "facility_type": "OD",
+    "description": "E002 OD row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-040",
+    "month": "202604",
+    "type": "whitespace_key",
+    "entity_id": "E001",
+    "facility_type": "TL",
+    "description": "E001 TL row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-041",
+    "month": "202604",
+    "type": "whitespace_key",
+    "entity_id": "E006",
+    "facility_type": "LC",
+    "description": "E006 LC row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-042",
+    "month": "202605",
+    "type": "whitespace_key",
+    "entity_id": "E003",
+    "facility_type": "WC",
+    "description": "E003 WC row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-043",
+    "month": "202606",
+    "type": "whitespace_key",
+    "entity_id": "E009",
+    "facility_type": "TL",
+    "description": "E009 TL row carries a trailing space on the entity key"
+  },
+  {
+    "id": "ERR-044",
+    "month": "202601",
+    "type": "unmapped_entity",
+    "entity_id": "E091",
+    "facility_type": null,
+    "description": "E091 appears in the 202601 exposure extract with no matching limit record"
+  },
+  {
+    "id": "ERR-045",
+    "month": "202602",
+    "type": "unmapped_entity",
+    "entity_id": "E092",
+    "facility_type": null,
+    "description": "E092 appears in the 202602 exposure extract with no matching limit record"
+  },
+  {
+    "id": "ERR-046",
+    "month": "202604",
+    "type": "unmapped_entity",
+    "entity_id": "E093",
+    "facility_type": null,
+    "description": "E093 appears in the 202604 exposure extract with no matching limit record"
+  },
+  {
+    "id": "ERR-047",
+    "month": "202606",
+    "type": "unmapped_entity",
+    "entity_id": "E094",
+    "facility_type": null,
+    "description": "E094 appears in the 202606 exposure extract with no matching limit record"
+  },
+  {
+    "id": "ERR-048",
+    "month": "202602",
+    "type": "stale_asof_date",
+    "entity_id": "E004",
+    "facility_type": null,
+    "description": "E004 rows carry the prior month end 2026-01-31 in the 202602 extract"
+  },
+  {
+    "id": "ERR-049",
+    "month": "202604",
+    "type": "stale_asof_date",
+    "entity_id": "E011",
+    "facility_type": null,
+    "description": "E011 rows carry the prior month end 2026-03-31 in the 202604 extract"
+  },
+  {
+    "id": "ERR-050",
+    "month": "202605",
+    "type": "stale_asof_date",
+    "entity_id": "E005",
+    "facility_type": null,
+    "description": "E005 rows carry the prior month end 2026-04-30 in the 202605 extract"
+  }
+]

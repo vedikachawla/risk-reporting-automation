@@ -1,0 +1,6 @@
+source,step,record,before,after
+exposures_202602.csv,strip_entity_key,row 29,'E010 ',E010
+exposures_202602.csv,coerce_amount,row 9,"'165,826,399.56'",165826399.56
+exposures_202602.csv,parse_date,as_of_date,%d/%m/%Y,38/38 parsed
+summary_202602.csv,parse_date,as_of_date,%d/%m/%Y,12/12 parsed
+limits_202602.csv,parse_date,review_date,%d/%m/%Y,12/12 parsed

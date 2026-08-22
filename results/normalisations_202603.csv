@@ -1,0 +1,17 @@
+source,step,record,before,after
+exposures_202603.csv,rename_column,Entity ID,Entity ID,entity_id
+exposures_202603.csv,rename_column,Entity Name,Entity Name,entity_name
+exposures_202603.csv,rename_column,Facility Type,Facility Type,facility_type
+exposures_202603.csv,rename_column,Currency,Currency,currency
+exposures_202603.csv,rename_column,Exposure Amount,Exposure Amount,exposure_amount
+exposures_202603.csv,rename_column,As Of Date,As Of Date,as_of_date
+exposures_202603.csv,rename_column,Rating,Rating,rating
+exposures_202603.csv,strip_entity_key,row 6,'E002 ',E002
+exposures_202603.csv,coerce_amount,row 27,"'433,149,345.20'",433149345.20
+exposures_202603.csv,parse_date,as_of_date,%d-%b-%Y,38/38 parsed
+summary_202603.csv,rename_column,Entity ID,Entity ID,entity_id
+summary_202603.csv,rename_column,Entity Name,Entity Name,entity_name
+summary_202603.csv,rename_column,Total Exposure,Total Exposure,total_exposure
+summary_202603.csv,rename_column,As Of Date,As Of Date,as_of_date
+summary_202603.csv,parse_date,as_of_date,%d-%b-%Y,11/11 parsed
+limits_202603.csv,parse_date,review_date,%d-%b-%Y,12/12 parsed

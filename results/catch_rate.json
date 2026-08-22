@@ -1,0 +1,245 @@
+{
+  "seeded_total": 50,
+  "caught": 50,
+  "missed": 0,
+  "catch_rate": 1.0,
+  "caught_only_by_movement_control": [],
+  "caught_by_one_control_only": [
+    "ERR-008",
+    "ERR-009",
+    "ERR-010",
+    "ERR-011",
+    "ERR-012",
+    "ERR-013",
+    "ERR-014",
+    "ERR-015",
+    "ERR-016",
+    "ERR-017",
+    "ERR-018",
+    "ERR-019",
+    "ERR-020",
+    "ERR-021",
+    "ERR-031",
+    "ERR-032",
+    "ERR-033",
+    "ERR-034",
+    "ERR-035",
+    "ERR-037",
+    "ERR-039",
+    "ERR-042",
+    "ERR-043",
+    "ERR-044",
+    "ERR-048",
+    "ERR-049",
+    "ERR-050"
+  ],
+  "entity_level_exceptions": 103,
+  "portfolio_level_exceptions": 6,
+  "false_positive_count": 16,
+  "false_positives_after_a_seeded_error_on_the_same_entity": 14,
+  "false_positives_by_control": {
+    "CTL-14": 3,
+    "CTL-17": 8,
+    "CTL-15": 3,
+    "CTL-18": 2
+  },
+  "by_type": {
+    "duplicate_row": {
+      "seeded": 7,
+      "caught": 7,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-04": 7,
+        "CTL-12": 7,
+        "CTL-17": 6,
+        "CTL-18": 4
+      }
+    },
+    "wrong_year_date": {
+      "seeded": 6,
+      "caught": 6,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-05": 6
+      }
+    },
+    "number_as_text": {
+      "seeded": 8,
+      "caught": 8,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-03": 8
+      }
+    },
+    "missing_entity": {
+      "seeded": 4,
+      "caught": 4,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-14": 4,
+        "CTL-17": 4
+      }
+    },
+    "sign_flip": {
+      "seeded": 5,
+      "caught": 5,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-08": 5,
+        "CTL-12": 5,
+        "CTL-17": 4
+      }
+    },
+    "detail_summary_break": {
+      "seeded": 6,
+      "caught": 6,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-12": 6,
+        "CTL-17": 1
+      }
+    },
+    "whitespace_key": {
+      "seeded": 7,
+      "caught": 7,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-02": 7,
+        "CTL-17": 3
+      }
+    },
+    "unmapped_entity": {
+      "seeded": 4,
+      "caught": 4,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-16": 4,
+        "CTL-15": 3
+      }
+    },
+    "stale_asof_date": {
+      "seeded": 3,
+      "caught": 3,
+      "missed": 0,
+      "controls_that_fired": {
+        "CTL-05": 3
+      }
+    }
+  },
+  "missed_detail": [],
+  "false_positives": [
+    {
+      "control_id": "CTL-14",
+      "entity_id": "E091",
+      "period": "202602",
+      "observed_value": "absent this month",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E002",
+      "period": "202602",
+      "observed_value": "-222,471,049.06 (-15.5%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E012",
+      "period": "202602",
+      "observed_value": "420,547,445.47 (+65.8%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-14",
+      "entity_id": "E092",
+      "period": "202603",
+      "observed_value": "absent this month",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-15",
+      "entity_id": "E011",
+      "period": "202603",
+      "observed_value": "not present last month",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E007",
+      "period": "202603",
+      "observed_value": "-880,239,530.74 (-27.8%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E009",
+      "period": "202603",
+      "observed_value": "1,279,282,125.34 (+154.4%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E092",
+      "period": "202603",
+      "observed_value": "-52,386,841.14 (-100.0%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-15",
+      "entity_id": "E004",
+      "period": "202604",
+      "observed_value": "not present last month",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E007",
+      "period": "202604",
+      "observed_value": "734,524,227.94 (+32.2%)",
+      "same_entity_seeded_last_month": false
+    },
+    {
+      "control_id": "CTL-18",
+      "entity_id": "E007",
+      "period": "202604",
+      "observed_value": "103.9% of limit",
+      "same_entity_seeded_last_month": false
+    },
+    {
+      "control_id": "CTL-14",
+      "entity_id": "E093",
+      "period": "202605",
+      "observed_value": "absent this month",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E008",
+      "period": "202605",
+      "observed_value": "350,812,662.54 (+39.5%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-15",
+      "entity_id": "E007",
+      "period": "202606",
+      "observed_value": "not present last month",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-17",
+      "entity_id": "E004",
+      "period": "202606",
+      "observed_value": "-425,047,838.06 (-43.6%)",
+      "same_entity_seeded_last_month": true
+    },
+    {
+      "control_id": "CTL-18",
+      "entity_id": "E007",
+      "period": "202606",
+      "observed_value": "101.1% of limit",
+      "same_entity_seeded_last_month": true
+    }
+  ],
+  "matching_rule": "an exception matches a seeded error when entity and period agree; every (month, entity) pair in the key is unique"
+}

@@ -1,0 +1,13 @@
+source,step,record,before,after
+exposures_202605.csv,rename_column,EntityID,EntityID,entity_id
+exposures_202605.csv,rename_column,EntityName,EntityName,entity_name
+exposures_202605.csv,rename_column,FacilityType,FacilityType,facility_type
+exposures_202605.csv,rename_column,Currency,Currency,currency
+exposures_202605.csv,rename_column,ExposureAmount,ExposureAmount,exposure_amount
+exposures_202605.csv,rename_column,AsOfDate,AsOfDate,as_of_date
+exposures_202605.csv,rename_column,Rating,Rating,rating
+exposures_202605.csv,strip_entity_key,row 8,'E003 ',E003
+exposures_202605.csv,coerce_amount,row 3,"'702,920,208.96'",702920208.96
+exposures_202605.csv,parse_date,as_of_date,%m/%d/%Y,37/37 parsed
+summary_202605.csv,parse_date,as_of_date,%m/%d/%Y,11/11 parsed
+limits_202605.csv,parse_date,review_date,%m/%d/%Y,12/12 parsed

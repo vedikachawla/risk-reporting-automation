@@ -1,0 +1,109 @@
+control_id,control_name,period,passed,exception_count
+CTL-01,Header shape,202601,True,0
+CTL-02,Entity key hygiene,202601,False,1
+CTL-03,Numeric type integrity,202601,False,2
+CTL-04,Duplicate facility rows,202601,False,1
+CTL-05,As-of date agrees with period,202601,True,0
+CTL-06,Date parse coverage,202601,True,0
+CTL-07,Mandatory field completeness,202601,True,0
+CTL-08,Sign convention on drawn exposure,202601,False,1
+CTL-09,Amount magnitude bounds,202601,True,0
+CTL-10,Rating domain,202601,True,0
+CTL-11,Currency domain,202601,True,0
+CTL-12,Detail ties to summary by entity,202601,False,3
+CTL-13,Detail ties to summary at portfolio level,202601,False,1
+CTL-14,Entity population against prior month,202601,True,0
+CTL-15,New entity without a prior-month record,202601,True,0
+CTL-16,Reference data completeness,202601,False,1
+CTL-17,Period-over-period movement,202601,True,0
+CTL-18,Limit utilisation,202601,True,0
+CTL-01,Header shape,202602,True,0
+CTL-02,Entity key hygiene,202602,False,1
+CTL-03,Numeric type integrity,202602,False,1
+CTL-04,Duplicate facility rows,202602,False,1
+CTL-05,As-of date agrees with period,202602,False,2
+CTL-06,Date parse coverage,202602,True,0
+CTL-07,Mandatory field completeness,202602,True,0
+CTL-08,Sign convention on drawn exposure,202602,False,1
+CTL-09,Amount magnitude bounds,202602,True,0
+CTL-10,Rating domain,202602,True,0
+CTL-11,Currency domain,202602,True,0
+CTL-12,Detail ties to summary by entity,202602,False,3
+CTL-13,Detail ties to summary at portfolio level,202602,False,1
+CTL-14,Entity population against prior month,202602,False,2
+CTL-15,New entity without a prior-month record,202602,False,1
+CTL-16,Reference data completeness,202602,False,1
+CTL-17,Period-over-period movement,202602,False,6
+CTL-18,Limit utilisation,202602,False,1
+CTL-01,Header shape,202603,True,0
+CTL-02,Entity key hygiene,202603,False,1
+CTL-03,Numeric type integrity,202603,False,1
+CTL-04,Duplicate facility rows,202603,False,1
+CTL-05,As-of date agrees with period,202603,False,2
+CTL-06,Date parse coverage,202603,True,0
+CTL-07,Mandatory field completeness,202603,True,0
+CTL-08,Sign convention on drawn exposure,202603,False,1
+CTL-09,Amount magnitude bounds,202603,True,0
+CTL-10,Rating domain,202603,True,0
+CTL-11,Currency domain,202603,True,0
+CTL-12,Detail ties to summary by entity,202603,False,3
+CTL-13,Detail ties to summary at portfolio level,202603,False,1
+CTL-14,Entity population against prior month,202603,False,2
+CTL-15,New entity without a prior-month record,202603,False,1
+CTL-16,Reference data completeness,202603,True,0
+CTL-17,Period-over-period movement,202603,False,6
+CTL-18,Limit utilisation,202603,True,0
+CTL-01,Header shape,202604,True,0
+CTL-02,Entity key hygiene,202604,False,2
+CTL-03,Numeric type integrity,202604,False,2
+CTL-04,Duplicate facility rows,202604,False,1
+CTL-05,As-of date agrees with period,202604,False,2
+CTL-06,Date parse coverage,202604,True,0
+CTL-07,Mandatory field completeness,202604,True,0
+CTL-08,Sign convention on drawn exposure,202604,False,1
+CTL-09,Amount magnitude bounds,202604,True,0
+CTL-10,Rating domain,202604,True,0
+CTL-11,Currency domain,202604,True,0
+CTL-12,Detail ties to summary by entity,202604,False,3
+CTL-13,Detail ties to summary at portfolio level,202604,False,1
+CTL-14,Entity population against prior month,202604,True,0
+CTL-15,New entity without a prior-month record,202604,False,2
+CTL-16,Reference data completeness,202604,False,1
+CTL-17,Period-over-period movement,202604,False,5
+CTL-18,Limit utilisation,202604,False,1
+CTL-01,Header shape,202605,True,0
+CTL-02,Entity key hygiene,202605,False,1
+CTL-03,Numeric type integrity,202605,False,1
+CTL-04,Duplicate facility rows,202605,False,1
+CTL-05,As-of date agrees with period,202605,False,2
+CTL-06,Date parse coverage,202605,True,0
+CTL-07,Mandatory field completeness,202605,True,0
+CTL-08,Sign convention on drawn exposure,202605,False,1
+CTL-09,Amount magnitude bounds,202605,True,0
+CTL-10,Rating domain,202605,True,0
+CTL-11,Currency domain,202605,True,0
+CTL-12,Detail ties to summary by entity,202605,False,3
+CTL-13,Detail ties to summary at portfolio level,202605,False,1
+CTL-14,Entity population against prior month,202605,False,2
+CTL-15,New entity without a prior-month record,202605,True,0
+CTL-16,Reference data completeness,202605,True,0
+CTL-17,Period-over-period movement,202605,False,4
+CTL-18,Limit utilisation,202605,False,1
+CTL-01,Header shape,202606,True,0
+CTL-02,Entity key hygiene,202606,False,1
+CTL-03,Numeric type integrity,202606,False,1
+CTL-04,Duplicate facility rows,202606,False,2
+CTL-05,As-of date agrees with period,202606,False,1
+CTL-06,Date parse coverage,202606,True,0
+CTL-07,Mandatory field completeness,202606,True,0
+CTL-08,Sign convention on drawn exposure,202606,True,0
+CTL-09,Amount magnitude bounds,202606,True,0
+CTL-10,Rating domain,202606,True,0
+CTL-11,Currency domain,202606,True,0
+CTL-12,Detail ties to summary by entity,202606,False,3
+CTL-13,Detail ties to summary at portfolio level,202606,False,1
+CTL-14,Entity population against prior month,202606,False,1
+CTL-15,New entity without a prior-month record,202606,False,2
+CTL-16,Reference data completeness,202606,False,1
+CTL-17,Period-over-period movement,202606,False,5
+CTL-18,Limit utilisation,202606,False,3

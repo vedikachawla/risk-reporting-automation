@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+COMMIT-PLAN.md
+
+# regenerated in under a second by src/generate_extracts.py with a fixed seed.
+# results/ and outputs/ are committed instead, since the README cites them and
+# nobody browsing the repo on GitHub is going to run anything first.
+data/extracts/*.csv
+!data/extracts/.gitkeep

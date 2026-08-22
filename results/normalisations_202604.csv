@@ -1,0 +1,9 @@
+source,step,record,before,after
+exposures_202604.csv,rename_column,exposure_amt,exposure_amt,exposure_amount
+exposures_202604.csv,strip_entity_key,row 0,'E001 ',E001
+exposures_202604.csv,strip_entity_key,row 18,'E006 ',E006
+exposures_202604.csv,coerce_amount,row 13,"'583,009,364.56'",583009364.56
+exposures_202604.csv,coerce_amount,row 35,"'214,035,533.47'",214035533.47
+exposures_202604.csv,parse_date,as_of_date,%Y-%m-%d,41/41 parsed
+summary_202604.csv,parse_date,as_of_date,%Y-%m-%d,13/13 parsed
+limits_202604.csv,parse_date,review_date,%Y-%m-%d,12/12 parsed

@@ -1,0 +1,19 @@
+control_id,control_name,period,passed,exception_count
+CTL-01,Header shape,202602,True,0
+CTL-02,Entity key hygiene,202602,False,1
+CTL-03,Numeric type integrity,202602,False,1
+CTL-04,Duplicate facility rows,202602,False,1
+CTL-05,As-of date agrees with period,202602,False,2
+CTL-06,Date parse coverage,202602,True,0
+CTL-07,Mandatory field completeness,202602,True,0
+CTL-08,Sign convention on drawn exposure,202602,False,1
+CTL-09,Amount magnitude bounds,202602,True,0
+CTL-10,Rating domain,202602,True,0
+CTL-11,Currency domain,202602,True,0
+CTL-12,Detail ties to summary by entity,202602,False,3
+CTL-13,Detail ties to summary at portfolio level,202602,False,1
+CTL-14,Entity population against prior month,202602,False,2
+CTL-15,New entity without a prior-month record,202602,False,1
+CTL-16,Reference data completeness,202602,False,1
+CTL-17,Period-over-period movement,202602,False,6
+CTL-18,Limit utilisation,202602,False,1

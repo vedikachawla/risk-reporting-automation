@@ -1,0 +1,11 @@
+control_id,control_name,entity_id,period,observed_value,expected_value,severity
+CTL-02,Entity key hygiene,E005,202601,'E005 ',E005,high
+CTL-03,Numeric type integrity,E006,202601,"'478,680,795.56'",numeric with no separators,high
+CTL-03,Numeric type integrity,E009,202601,"'624,950,464.71'",numeric with no separators,high
+CTL-04,Duplicate facility rows,E002,202601,2 rows for WC,1 row,high
+CTL-08,Sign convention on drawn exposure,E012,202601,"-217,625,191.93",at or above zero,high
+CTL-12,Detail ties to summary by entity,E002,202601,"detail 1,433,722,786.19","summary 1,248,612,177.78",high
+CTL-12,Detail ties to summary by entity,E003,202601,"detail 1,292,839,986.13","summary 1,336,975,585.42",high
+CTL-12,Detail ties to summary by entity,E012,202601,"detail 638,766,247.32","summary 1,074,016,631.18",high
+CTL-13,Detail ties to summary at portfolio level,PORTFOLIO,202601,"detail 19,554,973,967.30","summary 19,849,249,342.04",high
+CTL-16,Reference data completeness,E091,202601,no limit record,a limit record,high

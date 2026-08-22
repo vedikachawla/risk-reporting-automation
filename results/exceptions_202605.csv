@@ -1,0 +1,18 @@
+control_id,control_name,entity_id,period,observed_value,expected_value,severity
+CTL-02,Entity key hygiene,E003,202605,'E003 ',E003,high
+CTL-03,Numeric type integrity,E001,202605,"'702,920,208.96'",numeric with no separators,high
+CTL-04,Duplicate facility rows,E004,202605,2 rows for TL,1 row,high
+CTL-05,As-of date agrees with period,E005,202605,2026-04-30,2026-05-31,high
+CTL-05,As-of date agrees with period,E009,202605,2025-05-31,2026-05-31,high
+CTL-08,Sign convention on drawn exposure,E010,202605,"-363,137,714.78",at or above zero,high
+CTL-12,Detail ties to summary by entity,E004,202605,"detail 975,297,106.66","summary 534,831,235.00",high
+CTL-12,Detail ties to summary by entity,E010,202605,"detail 605,196,500.53","summary 1,331,471,930.09",high
+CTL-12,Detail ties to summary by entity,E012,202605,"detail 1,050,479,902.19","summary 1,121,659,541.03",high
+CTL-13,Detail ties to summary at portfolio level,PORTFOLIO,202605,"detail 16,467,867,614.48","summary 16,824,856,811.22",high
+CTL-14,Entity population against prior month,E007,202605,absent this month,"present, as last month",high
+CTL-14,Entity population against prior month,E093,202605,absent this month,"present, as last month",high
+CTL-17,Period-over-period movement,E004,202605,"424,450,944.37 (+77.1%)",within 15%,medium
+CTL-17,Period-over-period movement,E007,202605,"-3,015,904,009.06 (-100.0%)",within 15%,medium
+CTL-17,Period-over-period movement,E008,202605,"350,812,662.54 (+39.5%)",within 15%,medium
+CTL-17,Period-over-period movement,E010,202605,"-1,259,252,865.35 (-67.5%)",within 15%,medium
+CTL-18,Limit utilisation,E004,202605,132.0% of limit,at or under 100%,high

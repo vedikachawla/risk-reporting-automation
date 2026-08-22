@@ -1,0 +1,40 @@
+{
+  "months": [
+    "202601",
+    "202602",
+    "202603",
+    "202604",
+    "202605",
+    "202606"
+  ],
+  "controls_defined": 18,
+  "controls_that_never_fired": [
+    "CTL-01",
+    "CTL-06",
+    "CTL-07",
+    "CTL-09",
+    "CTL-10",
+    "CTL-11"
+  ],
+  "total_exceptions": 109,
+  "exceptions_by_severity": {
+    "high": 77,
+    "medium": 32
+  },
+  "exceptions_by_control": {
+    "CTL-17": 26,
+    "CTL-12": 18,
+    "CTL-05": 9,
+    "CTL-03": 8,
+    "CTL-02": 7,
+    "CTL-04": 7,
+    "CTL-14": 7,
+    "CTL-13": 6,
+    "CTL-15": 6,
+    "CTL-18": 6,
+    "CTL-08": 5,
+    "CTL-16": 4
+  },
+  "exposure_rows_read": 234,
+  "normalisations_logged": 59
+}
